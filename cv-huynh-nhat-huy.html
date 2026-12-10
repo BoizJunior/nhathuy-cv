@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<link rel="icon" href="data:,">
+<title>CV Huỳnh Nhật Huy</title>
+<meta name="description" content="CV của Huỳnh Nhật Huy — sinh viên năm 4 HUTECH, định hướng Cloud Engineer.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#f4f6f8; --paper:#ffffff; --ink:#17202a; --muted:#5b6b7a; --line:#dde4ea;
+    --accent:#e85d04; --accent-ink:#b34700; --chip:#eef2f5; --chip-ink:#2c3e4f;
+  }
+  @media (prefers-color-scheme: dark){
+    :root{ --bg:#0e141b; --paper:#16202b; --ink:#edf2f7; --muted:#a7b6c4; --line:#2a3a49;
+      --accent:#ff8a3d; --accent-ink:#ffb27a; --chip:#1e2e3e; --chip-ink:#d7e4ef; }
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
+    font-size:16px;line-height:1.65;
+    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
+  a{color:var(--accent-ink);text-decoration:none}
+  a:hover{text-decoration:underline}
+  .sheet{max-width:960px;margin:0 auto;padding:28px 18px 56px}
+  .paper{background:var(--paper);border:1px solid var(--line);border-radius:20px;
+    padding:clamp(28px,5vw,56px);box-shadow:0 18px 45px rgba(15,35,55,.08)}
+
+  /* Header */
+  header{border-bottom:3px solid var(--accent);padding-bottom:26px;margin-bottom:30px}
+  .role{color:var(--accent-ink);font-weight:700;font-size:.92rem;letter-spacing:.02em;margin:0 0 6px}
+  h1{font-family:"Newsreader",Georgia,serif;font-size:clamp(2.3rem,6vw,3.6rem);
+    line-height:1.08;margin:0 0 14px;font-weight:700}
+  .summary{max-width:42em;color:var(--muted);margin:0 0 20px}
+  .contact{display:flex;flex-wrap:wrap;gap:8px 10px;list-style:none;margin:0;padding:0}
+  .contact a,.contact span{display:inline-flex;align-items:center;min-height:36px;
+    padding:6px 14px;border:1px solid var(--line);border-radius:999px;
+    font-size:.9rem;font-weight:500;color:var(--ink);background:var(--chip)}
+  .contact a:hover{border-color:var(--accent);text-decoration:none}
+
+  /* Layout */
+  .cols{display:grid;grid-template-columns:1fr;gap:36px}
+  @media (min-width:760px){
+    .cols{grid-template-columns:minmax(0,1fr) 270px;gap:48px}
+    aside{border-left:1px solid var(--line);padding-left:32px}
+  }
+  section{margin-bottom:34px}
+  section:last-child{margin-bottom:0}
+  h2{font-size:.82rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
+    color:var(--muted);margin:0 0 16px;display:flex;align-items:center;gap:12px}
+  h2::after{content:"";flex:1;height:1px;background:var(--line)}
+  h3{font-size:1.08rem;margin:0;line-height:1.4}
+  .where{color:var(--accent-ink);font-weight:600}
+  .when{color:var(--muted);font-size:.88rem;white-space:nowrap}
+  .item{margin-bottom:22px}
+  .item:last-child{margin-bottom:0}
+  .item-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 16px}
+  .item p{margin:6px 0 0;color:var(--muted)}
+  ul.tight{margin:8px 0 0;padding-left:1.15em;color:var(--muted)}
+  ul.tight li{margin:3px 0}
+  ul.tight li::marker{color:var(--accent)}
+
+  .skill-group{margin-bottom:18px}
+  .skill-group:last-child{margin-bottom:0}
+  .skill-group h3{font-size:.95rem;margin-bottom:8px}
+  .chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
+  .chips li{background:var(--chip);color:var(--chip-ink);border-radius:8px;
+    padding:4px 10px;font-size:.85rem;font-weight:500}
+  .fact{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
+  .fact:last-child{border-bottom:0}
+  .fact dt{color:var(--muted);font-size:.9rem}
+  .fact dd{margin:0;font-weight:600;text-align:right;font-size:.92rem}
+  dl{margin:0}
+
+  .portfolio{border:1.5px dashed var(--line);border-radius:14px;padding:20px 22px}
+  .portfolio p{margin:0;color:var(--muted)}
+  .portfolio strong{color:var(--ink)}
+
+  footer{max-width:960px;margin:0 auto;padding:0 18px 8px;text-align:center;
+    color:var(--muted);font-size:.85rem}
+  @media print{
+    body{background:#fff}
+    .sheet{padding:0}
+    .paper{border:0;box-shadow:none;border-radius:0}
+    footer{display:none}
+  }
+</style>
+</head>
+<body>
+<div class="sheet">
+  <main class="paper">
+    <header>
+      <p class="role">Cloud Engineer Intern · Frontend Developer Intern</p>
+      <h1>Huỳnh Nhật Huy</h1>
+      <p class="summary">Sinh viên năm 4 tại HUTECH (TP. Hồ Chí Minh), định hướng trở thành
+        Cloud Engineer. Đang xây nền tảng frontend với React, backend Node.js/PostgreSQL
+        và điện toán đám mây AWS qua đồ án tốt nghiệp và quá trình tự học.</p>
+      <ul class="contact">
+        <li><a href="mailto:huyhn.longan@gmail.com">huyhn.longan@gmail.com</a></li>
+        <li><a href="tel:+84772954192">0772 954 192</a></li>
+        <li><span>TP. Hồ Chí Minh, Việt Nam</span></li>
+        <li><span>nhathuy.cv</span></li>
+      </ul>
+    </header>
+
+    <div class="cols">
+      <div>
+        <section aria-labelledby="edu">
+          <h2 id="edu">Học vấn</h2>
+          <div class="item">
+            <div class="item-head">
+              <h3>Đại học Công nghệ TP. Hồ Chí Minh (HUTECH)</h3>
+              <span class="when">Năm 4</span>
+            </div>
+            <p><span class="where">Viện Đào tạo Quốc tế — chương trình liên kết OUM</span></p>
+            <ul class="tight">
+              <li>GPA: <strong>3.3 / 4.0</strong></li>
+              <li>Lớp: 23BOIT01</li>
+            </ul>
+          </div>
+        </section>
+
+        <section aria-labelledby="exp">
+          <h2 id="exp">Kinh nghiệm</h2>
+          <div class="item">
+            <div class="item-head">
+              <h3>Cộng tác viên — Viện Quốc tế, HUTECH</h3>
+              <span class="when">2023 — nay</span>
+            </div>
+            <p>Hỗ trợ các hoạt động của Viện Quốc tế trong thời gian theo học tại trường.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="proj">
+          <h2 id="proj">Dự án</h2>
+          <div class="item">
+            <div class="item-head">
+              <h3>Đồ án tốt nghiệp — Web thương mại điện tử máy tính &amp; linh kiện</h3>
+              <span class="when">Đang thực hiện</span>
+            </div>
+            <p>Website bán máy tính và linh kiện với bộ máy kiểm tra tương thích
+              (Compatibility Engine) theo luật xác định và tìm kiếm bằng ngôn ngữ tự nhiên.</p>
+            <ul class="tight">
+              <li>Frontend: React (Vite) · Backend: Express · Cơ sở dữ liệu: PostgreSQL (chuẩn hóa + JSONB)</li>
+              <li>Triển khai trên AWS (EC2)</li>
+              <li>Kiểm tra tương thích PSU↔VGA, CPU↔Mainboard, RAM↔Mainboard/CPU, Case↔kích thước VGA</li>
+            </ul>
+          </div>
+        </section>
+
+        <section aria-labelledby="portfolio">
+          <h2 id="portfolio">Portfolio</h2>
+          <div class="portfolio">
+            <p><strong>Sắp cập nhật.</strong> Các dự án và sản phẩm thực hành sẽ được gắn tại đây.</p>
+          </div>
+        </section>
+      </div>
+
+      <aside>
+        <section aria-labelledby="skills">
+          <h2 id="skills">Kỹ năng</h2>
+          <div class="skill-group">
+            <h3>Frontend</h3>
+            <ul class="chips">
+              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Backend &amp; dữ liệu</h3>
+            <ul class="chips">
+              <li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>SQL</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Cloud</h3>
+            <ul class="chips">
+              <li>AWS</li><li>EC2</li><li>AWS Skill Builder</li>
+            </ul>
+          </div>
+          <div class="skill-group">
+            <h3>Công cụ</h3>
+            <ul class="chips">
+              <li>Git</li><li>GitHub</li><li>VS Code</li><li>Android Studio</li>
+            </ul>
+          </div>
+        </section>
+
+        <section aria-labelledby="certs">
+          <h2 id="certs">Học tập &amp; chứng chỉ</h2>
+          <div class="item">
+            <h3>AWS Academy Cloud Foundations</h3>
+            <p>Hoàn thành khóa học với kết quả 92.63%.</p>
+          </div>
+          <div class="item">
+            <h3>AWS Certified Cloud Practitioner (CLF-C02)</h3>
+            <p>Đang ôn luyện.</p>
+          </div>
+          <div class="item">
+            <h3>Scrimba — Frontend Developer Path</h3>
+            <p>Đang học: HTML/CSS, JavaScript, APIs và React.</p>
+          </div>
+        </section>
+
+        <section aria-labelledby="info">
+          <h2 id="info">Thông tin nhanh</h2>
+          <dl>
+            <div class="fact"><dt>Định hướng</dt><dd>Cloud Engineer</dd></div>
+            <div class="fact"><dt>Trường</dt><dd>HUTECH</dd></div>
+            <div class="fact"><dt>GPA</dt><dd>3.3 / 4.0</dd></div>
+            <div class="fact"><dt>Nơi ở</dt><dd>TP. Hồ Chí Minh</dd></div>
+          </dl>
+        </section>
+      </aside>
+    </div>
+  </main>
+</div>
+<footer>Huỳnh Nhật Huy · nhathuy.cv</footer>
+</body>
+</html>
