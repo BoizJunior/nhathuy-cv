@@ -1,224 +1,711 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="vi">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="color-scheme" content="light dark">
-<link rel="icon" href="data:,">
-<title>CV Huỳnh Nhật Huy</title>
-<meta name="description" content="CV của Huỳnh Nhật Huy — sinh viên năm 4 HUTECH, định hướng Cloud Engineer.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Newsreader:opsz,wght@6..72,600;6..72,700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --bg:#f4f6f8; --paper:#ffffff; --ink:#17202a; --muted:#5b6b7a; --line:#dde4ea;
-    --accent:#e85d04; --accent-ink:#b34700; --chip:#eef2f5; --chip-ink:#2c3e4f;
-  }
-  @media (prefers-color-scheme: dark){
-    :root{ --bg:#0e141b; --paper:#16202b; --ink:#edf2f7; --muted:#a7b6c4; --line:#2a3a49;
-      --accent:#ff8a3d; --accent-ink:#ffb27a; --chip:#1e2e3e; --chip-ink:#d7e4ef; }
-  }
-  *{box-sizing:border-box}
-  html{scroll-behavior:smooth}
-  body{margin:0;background:var(--bg);color:var(--ink);
-    font-family:"Be Vietnam Pro",system-ui,-apple-system,"Segoe UI",sans-serif;
-    font-size:16px;line-height:1.65;
-    padding-bottom:max(env(safe-area-inset-bottom,0px),var(--bottom-padding,0px));}
-  a{color:var(--accent-ink);text-decoration:none}
-  a:hover{text-decoration:underline}
-  .sheet{max-width:960px;margin:0 auto;padding:28px 18px 56px}
-  .paper{background:var(--paper);border:1px solid var(--line);border-radius:20px;
-    padding:clamp(28px,5vw,56px);box-shadow:0 18px 45px rgba(15,35,55,.08)}
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#9F3418" />
+  <meta name="description" content="FORNO Artisan Pizzeria: Pizza Napoli nướng củi 485 độ C trong 90 giây từ bột chua ủ lạnh 72 giờ, cà chua San Marzano và phô mai Fior di Latte." />
+  <title>FORNO | Artisan Wood-Fired Pizzeria</title>
 
-  /* Header */
-  header{border-bottom:3px solid var(--accent);padding-bottom:26px;margin-bottom:30px}
-  .role{color:var(--accent-ink);font-weight:700;font-size:.92rem;letter-spacing:.02em;margin:0 0 6px}
-  h1{font-family:"Newsreader",Georgia,serif;font-size:clamp(2.3rem,6vw,3.6rem);
-    line-height:1.08;margin:0 0 14px;font-weight:700}
-  .summary{max-width:42em;color:var(--muted);margin:0 0 20px}
-  .contact{display:flex;flex-wrap:wrap;gap:8px 10px;list-style:none;margin:0;padding:0}
-  .contact a,.contact span{display:inline-flex;align-items:center;min-height:36px;
-    padding:6px 14px;border:1px solid var(--line);border-radius:999px;
-    font-size:.9rem;font-weight:500;color:var(--ink);background:var(--chip)}
-  .contact a:hover{border-color:var(--accent);text-decoration:none}
+  <!-- DEPLOY STEP: Replace og:url and og:image with absolute live domain URLs before publishing -->
+  <meta property="og:title" content="FORNO | Artisan Wood-Fired Pizzeria" />
+  <meta property="og:description" content="Ủ bột lạnh 72 giờ. Nướng củi 90 giây ở 485°C. Trải nghiệm vũ điệu nguyên liệu Pizza Napoli." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://forno-pizza.example.com/" />
+  <meta property="og:image" content="https://forno-pizza.example.com/assets/menu-margherita.webp" />
 
-  /* Layout */
-  .cols{display:grid;grid-template-columns:1fr;gap:36px}
-  @media (min-width:760px){
-    .cols{grid-template-columns:minmax(0,1fr) 270px;gap:48px}
-    aside{border-left:1px solid var(--line);padding-left:32px}
-  }
-  section{margin-bottom:34px}
-  section:last-child{margin-bottom:0}
-  h2{font-size:.82rem;font-weight:800;letter-spacing:.14em;text-transform:uppercase;
-    color:var(--muted);margin:0 0 16px;display:flex;align-items:center;gap:12px}
-  h2::after{content:"";flex:1;height:1px;background:var(--line)}
-  h3{font-size:1.08rem;margin:0;line-height:1.4}
-  .where{color:var(--accent-ink);font-weight:600}
-  .when{color:var(--muted);font-size:.88rem;white-space:nowrap}
-  .item{margin-bottom:22px}
-  .item:last-child{margin-bottom:0}
-  .item-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:2px 16px}
-  .item p{margin:6px 0 0;color:var(--muted)}
-  ul.tight{margin:8px 0 0;padding-left:1.15em;color:var(--muted)}
-  ul.tight li{margin:3px 0}
-  ul.tight li::marker{color:var(--accent)}
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%239F3418'/%3E%3Cpath d='M6 23a10 10 0 0 1 20 0H6z' fill='none' stroke='%23F9F2E4' stroke-width='2.2'/%3E%3Ccircle cx='16' cy='19' r='2.6' fill='%23F9F2E4'/%3E%3C/svg%3E" />
 
-  .skill-group{margin-bottom:18px}
-  .skill-group:last-child{margin-bottom:0}
-  .skill-group h3{font-size:.95rem;margin-bottom:8px}
-  .chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0;padding:0}
-  .chips li{background:var(--chip);color:var(--chip-ink);border-radius:8px;
-    padding:4px 10px;font-size:.85rem;font-weight:500}
-  .fact{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px dashed var(--line)}
-  .fact:last-child{border-bottom:0}
-  .fact dt{color:var(--muted);font-size:.9rem}
-  .fact dd{margin:0;font-weight:600;text-align:right;font-size:.92rem}
-  dl{margin:0}
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Lora:ital,wght@0,500;0,600;1,500&family=Noto+Serif+Display:ital,wght@0,600;0,700;1,500&display=swap" rel="stylesheet" />
 
-  .portfolio{border:1.5px dashed var(--line);border-radius:14px;padding:20px 22px}
-  .portfolio p{margin:0;color:var(--muted)}
-  .portfolio strong{color:var(--ink)}
-
-  footer{max-width:960px;margin:0 auto;padding:0 18px 8px;text-align:center;
-    color:var(--muted);font-size:.85rem}
-  @media print{
-    body{background:#fff}
-    .sheet{padding:0}
-    .paper{border:0;box-shadow:none;border-radius:0}
-    footer{display:none}
-  }
-</style>
+  <link rel="stylesheet" href="css/styles.css" />
+  <script src="js/main.js" defer></script>
 </head>
 <body>
-<div class="sheet">
-  <main class="paper">
-    <header>
-      <p class="role">Cloud Engineer Intern · Frontend Developer Intern</p>
-      <h1>Huỳnh Nhật Huy</h1>
-      <p class="summary">Sinh viên năm 4 tại HUTECH (TP. Hồ Chí Minh), định hướng trở thành
-        Cloud Engineer. Đang xây nền tảng frontend với React, backend Node.js/PostgreSQL
-        và điện toán đám mây AWS qua đồ án tốt nghiệp và quá trình tự học.</p>
-      <ul class="contact">
-        <li><a href="mailto:huyhn.longan@gmail.com">huyhn.longan@gmail.com</a></li>
-        <li><a href="tel:+84772954192">0772 954 192</a></li>
-        <li><span>TP. Hồ Chí Minh, Việt Nam</span></li>
-        <li><span>nhathuy.cv</span></li>
-      </ul>
-    </header>
+  <a class="skip-link" href="#main">Bỏ qua đến nội dung chính</a>
 
-    <div class="cols">
-      <div>
-        <section aria-labelledby="edu">
-          <h2 id="edu">Học vấn</h2>
-          <div class="item">
-            <div class="item-head">
-              <h3>Đại học Công nghệ TP. Hồ Chí Minh (HUTECH)</h3>
-              <span class="when">Năm 4</span>
+  <!-- One fixed ambient dining-room grain and warm glow layer -->
+  <div class="ambient-env" aria-hidden="true"></div>
+
+  <!-- Adaptive Top Navigation (shifts cleanly between Terracotta Act 01 and Cream Act 02/03+) -->
+  <header class="site-header" id="site-header" data-theme="terracotta">
+    <div class="header-inner">
+      <a href="#top" class="brand-lockup" aria-label="Trang chủ FORNO Artisan Pizzeria">
+        <span class="brand-wordmark">FORNO</span>
+        <span class="brand-sub">artisan pizzeria</span>
+      </a>
+
+      <nav class="nav-center" aria-label="Điều hướng chính">
+        <div class="nav-links-group" id="nav-links-group">
+          <a href="#top" class="nav-link is-active">TRANG CHỦ</a>
+          <a href="#thuc-don" class="nav-link">THỰC ĐƠN</a>
+          <a href="#nghi-thuc" class="nav-link">NGHI THỨC</a>
+          <a href="#dat-ban" class="nav-link">ĐẶT BÀN</a>
+        </div>
+        <span class="nav-chapter-title" id="nav-chapter-title" aria-hidden="true">VŨ ĐIỆU NGUYÊN LIỆU</span>
+      </nav>
+
+      <div class="nav-right">
+        <a href="#dat-ban" class="nav-book-pill">
+          <span>ĐẶT BÀN NGAY</span>
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </a>
+
+        <a href="#thuc-don" class="nav-basil-badge" id="nav-basil-badge" aria-label="Xem nhanh thực đơn lò củi" inert>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="7" />
+            <path d="m20 20-3.5-3.5" />
+          </svg>
+        </a>
+
+        <button
+          type="button"
+          class="menu-toggle"
+          id="menu-toggle"
+          aria-label="Mở trình đơn di động"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#top" class="drawer-link">Trang chủ</a>
+      <a href="#thuc-don" class="drawer-link">Thực đơn lò củi</a>
+      <a href="#nghi-thuc" class="drawer-link">Nghi thức 485°C</a>
+      <a href="#cau-chuyen" class="drawer-link">Cảm nhận &amp; Hỏi đáp</a>
+      <a href="#dat-ban" class="drawer-cta">Đặt bàn ngay</a>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <!-- =========================================================================
+         3-ACT PINNED SCROLL STORY STAGE (Desktop scrub mode)
+         Drop-in Google Flow (Veo) Video Upgrade:
+         Set data-video-src="assets/pizza-scrub.mp4" once generated to activate
+         live WebGL2/Canvas Chroma-Blue video scrubbing automatically.
+         ========================================================================= -->
+    <section
+      class="story-track"
+      id="top"
+      data-video-src=""
+      data-video-bytes="14500000"
+      aria-label="Hành trình vị giác Pizza FORNO"
+    >
+      <div class="story-stage" id="story-stage">
+        <!-- Surface 1: San Marzano Brick Terracotta -->
+        <div class="stage-bg-terracotta" aria-hidden="true"></div>
+
+        <!-- Surface 2: Warm Semolina Parchment Curtain (wipes upward across Act 01 -> Act 02) -->
+        <div class="stage-bg-cream" id="cream-curtain" aria-hidden="true"></div>
+
+        <!-- Optional Drop-In Google Flow (Veo) Chroma-Keyed Video Layer -->
+        <div class="veo-video-layer" id="veo-video-layer" aria-hidden="true">
+          <video id="story-video" preload="none" muted playsinline aria-hidden="true" tabindex="-1"></video>
+          <canvas id="chroma-canvas" aria-hidden="true"></canvas>
+          <svg class="video-load-ring" id="video-load-ring" viewBox="0 0 48 48" aria-hidden="true">
+            <circle cx="24" cy="24" r="20" fill="none" stroke="rgba(249,242,228,0.22)" stroke-width="2.5" />
+            <circle class="ring-progress" cx="24" cy="24" r="20" fill="none" stroke="#F9F2E4" stroke-width="2.5" stroke-dasharray="126" style="stroke-dashoffset: var(--ld, 126)" />
+          </svg>
+        </div>
+
+        <!-- ===============================================================
+             FLOATING STUDIO PHOTOGRAPHY STAGE (crosses the terracotta/cream seam)
+             =============================================================== -->
+        <div class="food-stage" id="food-stage" aria-hidden="true">
+          <!-- Act 01: Physically separated wooden peel + hot Neapolitan cheese-pull slice -->
+          <div class="food-act1-wrap" id="food-act1-wrap">
+            <div class="food-act1-float">
+              <div class="food-act1-peel" id="food-act1-peel">
+                <img
+                  src="assets/pizza-act1-peel.webp"
+                  alt=""
+                  width="1200"
+                  height="896"
+                  fetchpriority="high"
+                  decoding="async"
+                  class="food-act1-img"
+                />
+              </div>
+              <div class="food-act1-slice" id="food-act1-slice">
+                <img
+                  src="assets/pizza-act1-slice.webp"
+                  alt=""
+                  width="1200"
+                  height="896"
+                  fetchpriority="high"
+                  decoding="async"
+                  class="food-act1-img"
+                />
+              </div>
             </div>
-            <p><span class="where">Viện Đào tạo Quốc tế — chương trình liên kết OUM</span></p>
-            <ul class="tight">
-              <li>GPA: <strong>3.3 / 4.0</strong></li>
-              <li>Lớp: 23BOIT01</li>
+          </div>
+
+          <!-- Act 03 7/8 Pizza on Plate Base + Pixel-Locked Final Wedge Slice (locks seam to 0.0px as 5 layers fuse into it) -->
+          <div class="food-act3-wrap" id="food-act3-wrap">
+            <div class="plate-contact-shadow" id="plate-shadow"></div>
+            <img
+              src="assets/pizza-plate-missing-slice.webp"
+              alt=""
+              width="1280"
+              height="714"
+              decoding="async"
+              class="food-act3-img"
+            />
+            <img
+              src="assets/pizza-slice-locked.webp"
+              alt=""
+              width="1280"
+              height="714"
+              decoding="async"
+              class="food-act3-locked-slice"
+              id="food-act3-locked-slice"
+            />
+          </div>
+
+          <!-- Act 02 -> Act 03: Five Isolated Triangular-Slice Layers that explode and slot directly into the missing wedge -->
+          <div class="food-act2-ballet" id="food-act2-ballet">
+            <div class="ballet-layer layer-crust" id="layer-crust">
+              <img src="assets/pizza-slice-crust.webp" alt="" width="1200" height="670" decoding="async" />
+            </div>
+            <div class="ballet-layer layer-sauce" id="layer-sauce">
+              <img src="assets/pizza-slice-sauce.webp" alt="" width="1200" height="670" decoding="async" />
+            </div>
+            <div class="ballet-layer layer-cheese" id="layer-cheese">
+              <img src="assets/pizza-slice-cheese.webp" alt="" width="1200" height="670" decoding="async" />
+            </div>
+            <div class="ballet-layer layer-pepperoni" id="layer-pepperoni">
+              <img src="assets/pizza-slice-pepperoni.webp" alt="" width="1200" height="670" decoding="async" />
+            </div>
+            <div class="ballet-layer layer-basil" id="layer-basil">
+              <img src="assets/pizza-slice-basil-oil.webp" alt="" width="1200" height="670" decoding="async" />
+            </div>
+          </div>
+        </div>
+
+        <!-- ===============================================================
+             BAND 01: ACT 01 EDITORIAL COPY (THE PULL / LÒ CỦI 485°C)
+             =============================================================== -->
+        <div class="band band-1" id="band-1" data-start="0.00" data-end="0.29" data-ramp="0.03">
+          <div class="editorial-rail" aria-hidden="true">
+            <span class="rail-num">01</span>
+            <span class="rail-line"></span>
+            <span class="rail-label">SECTION 01</span>
+            <span class="rail-line"></span>
+          </div>
+
+          <div class="act1-copy">
+            <p class="act1-kicker">LÒ CỦI 485°C</p>
+            <h1 class="act1-title">
+              <span class="line-mask"><span class="line-inner line-1">YÊU NGAY</span></span>
+              <span class="line-mask"><span class="line-inner line-2">MIẾNG</span></span>
+              <span class="line-mask"><span class="line-inner line-3">ĐẦU TIÊN.</span></span>
+            </h1>
+            <p class="act1-sub">
+              Ủ bột lạnh 72 giờ.<br />
+              Nướng củi 90 giây.
+            </p>
+            <div class="act1-cta-row">
+              <a href="#thuc-don" class="btn-cream-pill">
+                <span>KHÁM PHÁ THỰC ĐƠN</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m13 6 6 6-6 6" />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- ===============================================================
+             BAND 02: ACT 02 EDITORIAL COPY + 6 SELF-DRAWING SVG CALLOUTS
+             =============================================================== -->
+        <div class="band band-2" id="band-2" data-start="0.31" data-end="0.69" data-ramp="0.04" inert>
+          <div class="act2-heading-wrap" id="act2-heading-wrap">
+            <h2 class="act2-title">
+              MỘT CHÚT<br />
+              TỪ MỖI TẦNG VỊ.
+            </h2>
+          </div>
+
+          <!-- Six botanical/editorial SVG callouts pointing directly at the 5 floating layers -->
+          <div class="callout-stage" id="callout-stage" aria-label="Các tầng nguyên liệu của Pizza FORNO">
+            <svg class="callout-svg" viewBox="0 0 1200 720" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+              <!-- LEFT CALLOUT 1: Húng quế tươi (points to top-left basil leaf on the slice wedge) -->
+              <g class="callout-group" data-order="0">
+                <polyline class="callout-path" points="165,172 348,172 478,184" />
+                <circle class="callout-dot" cx="478" cy="184" r="3.4" />
+                <text class="callout-text" x="165" y="160">Húng quế tươi</text>
+              </g>
+
+              <!-- LEFT CALLOUT 2: Phô mai Fior di Latte (points to middle-left mozzarella wedge) -->
+              <g class="callout-group" data-order="2">
+                <polyline class="callout-path" points="118,374 316,374 468,362" />
+                <circle class="callout-dot" cx="468" cy="362" r="3.4" />
+                <text class="callout-text" x="118" y="362">Phô mai Fior di Latte</text>
+              </g>
+
+              <!-- LEFT CALLOUT 3: Đế bột ủ 72 giờ (points to bottom-left charred sourdough crust wedge) -->
+              <g class="callout-group" data-order="4">
+                <polyline class="callout-path" points="154,548 334,548 456,530" />
+                <circle class="callout-dot" cx="456" cy="530" r="3.4" />
+                <text class="callout-text" x="154" y="536">Đế bột ủ 72 giờ</text>
+              </g>
+
+              <!-- RIGHT CALLOUT 1: Dầu ô-liu nguyên chất (points to top-right olive oil droplets on the slice wedge) -->
+              <g class="callout-group" data-order="1">
+                <polyline class="callout-path" points="1055,152 848,152 716,174" />
+                <circle class="callout-dot" cx="716" cy="174" r="3.4" />
+                <text class="callout-text" x="854" y="140">Dầu ô-liu nguyên chất</text>
+              </g>
+
+              <!-- RIGHT CALLOUT 2: Pepperoni nướng cạnh (points to upper-mid pepperoni slice cluster) -->
+              <g class="callout-group" data-order="3">
+                <polyline class="callout-path" points="1058,284 854,284 714,268" />
+                <circle class="callout-dot" cx="714" cy="268" r="3.4" />
+                <text class="callout-text" x="860" y="272">Pepperoni nướng cạnh</text>
+              </g>
+
+              <!-- RIGHT CALLOUT 3: Sốt San Marzano (points to lower-mid tomato sauce wedge) -->
+              <g class="callout-group" data-order="5">
+                <polyline class="callout-path" points="1026,464 848,464 734,442" />
+                <circle class="callout-dot" cx="734" cy="442" r="3.4" />
+                <text class="callout-text" x="854" y="452">Sốt San Marzano</text>
+              </g>
+            </svg>
+
+            <!-- Screen-reader accessible ingredient list matching visual callouts -->
+            <ul class="sr-only">
+              <li>Húng quế tươi hái trong ngày</li>
+              <li>Dầu ô-liu nguyên chất ép lạnh</li>
+              <li>Pepperoni nướng cạnh giòn tự nhiên</li>
+              <li>Phô mai tươi Fior di Latte kéo sợi</li>
+              <li>Sốt cà chua San Marzano nghiền tay</li>
+              <li>Đế bột chua sourdough ủ lạnh 72 giờ</li>
             </ul>
           </div>
-        </section>
+        </div>
 
-        <section aria-labelledby="exp">
-          <h2 id="exp">Kinh nghiệm</h2>
-          <div class="item">
-            <div class="item-head">
-              <h3>Cộng tác viên — Viện Quốc tế, HUTECH</h3>
-              <span class="when">2023 — nay</span>
-            </div>
-            <p>Hỗ trợ các hoạt động của Viện Quốc tế trong thời gian theo học tại trường.</p>
+        <!-- ===============================================================
+             BAND 03: ACT 03 THE MASTERPIECE SETTLE
+             =============================================================== -->
+        <div class="band band-3" id="band-3" data-start="0.72" data-end="1.00" data-ramp="0.06" inert>
+          <div class="act3-header">
+            <span class="act3-num">03</span>
+            <span class="act3-kicker">TUYỆT TÁC</span>
+            <h2 class="act3-title">CHIẾC BÀN ĐANG CHỜ BẠN.</h2>
           </div>
-        </section>
 
-        <section aria-labelledby="proj">
-          <h2 id="proj">Dự án</h2>
-          <div class="item">
-            <div class="item-head">
-              <h3>Đồ án tốt nghiệp — Web thương mại điện tử máy tính &amp; linh kiện</h3>
-              <span class="when">Đang thực hiện</span>
-            </div>
-            <p>Website bán máy tính và linh kiện với bộ máy kiểm tra tương thích
-              (Compatibility Engine) theo luật xác định và tìm kiếm bằng ngôn ngữ tự nhiên.</p>
-            <ul class="tight">
-              <li>Frontend: React (Vite) · Backend: Express · Cơ sở dữ liệu: PostgreSQL (chuẩn hóa + JSONB)</li>
-              <li>Triển khai trên AWS (EC2)</li>
-              <li>Kiểm tra tương thích PSU↔VGA, CPU↔Mainboard, RAM↔Mainboard/CPU, Case↔kích thước VGA</li>
-            </ul>
+          <div class="act3-cta-wrap">
+            <a href="#dat-ban" class="btn-ink-outline">ĐẶT BÀN NGAY</a>
           </div>
-        </section>
+        </div>
 
-        <section aria-labelledby="portfolio">
-          <h2 id="portfolio">Portfolio</h2>
-          <div class="portfolio">
-            <p><strong>Sắp cập nhật.</strong> Các dự án và sản phẩm thực hành sẽ được gắn tại đây.</p>
-          </div>
-        </section>
+        <!-- Right-edge clickable 3-act vertical progress dots -->
+        <div class="stage-dots-right" id="stage-dots-right" role="group" aria-label="Chọn phân đoạn trải nghiệm">
+          <button type="button" class="stage-dot is-active" data-jump="0.02" aria-label="Phân đoạn 1: Lò củi 485 độ C" aria-current="step"></button>
+          <button type="button" class="stage-dot" data-jump="0.50" aria-label="Phân đoạn 2: Vũ điệu nguyên liệu"></button>
+          <button type="button" class="stage-dot" data-jump="0.95" aria-label="Phân đoạn 3: Tuyệt tác trên bàn"></button>
+        </div>
+
+        <!-- Bottom-center 3-step pill indicator -->
+        <div class="stage-dots-bottom" id="stage-dots-bottom" aria-hidden="true">
+          <span class="bottom-pill is-active"></span>
+          <span class="bottom-pill"></span>
+          <span class="bottom-pill"></span>
+        </div>
       </div>
 
-      <aside>
-        <section aria-labelledby="skills">
-          <h2 id="skills">Kỹ năng</h2>
-          <div class="skill-group">
-            <h3>Frontend</h3>
-            <ul class="chips">
-              <li>HTML</li><li>CSS</li><li>JavaScript</li><li>React</li>
-            </ul>
+      <!-- =======================================================================
+           DESIGNED STATIC HERO (Shown cleanly at all 5 static-hero gates:
+           phones, portrait tablets, coarse portrait, short horizontal phones, reduced motion)
+           ======================================================================= -->
+      <div class="static-hero" id="static-hero">
+        <div class="static-hero-top">
+          <div class="static-hero-inner">
+            <p class="static-kicker">LÒ CỦI 485°C · SECTION 01</p>
+            <h1 class="static-title">YÊU NGAY MIẾNG ĐẦU TIÊN.</h1>
+            <p class="static-sub">Ủ bột lạnh 72 giờ. Nướng củi 90 giây. Phục vụ nóng trên đĩa gốm thủ công.</p>
+            <div class="static-actions">
+              <a href="#dat-ban" class="btn-cream-pill">
+                <span>ĐẶT BÀN NGAY</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12h14" />
+                  <path d="m13 6 6 6-6 6" />
+                </svg>
+              </a>
+              <a href="#thuc-don" class="btn-ghost-cream">Xem thực đơn</a>
+            </div>
+            <figure class="static-pizza-figure">
+              <div class="static-pizza-stack">
+                <img
+                  src="assets/pizza-act1-peel.webp"
+                  alt=""
+                  width="1200"
+                  height="896"
+                  fetchpriority="high"
+                  class="static-peel-img"
+                />
+                <img
+                  src="assets/pizza-act1-slice.webp"
+                  alt="Miếng Pizza Napoli nướng củi với phô mai mozzarella kéo sợi nóng hổi trên xẻng gỗ óc chó"
+                  width="1200"
+                  height="896"
+                  fetchpriority="high"
+                  class="static-slice-img"
+                />
+              </div>
+            </figure>
           </div>
-          <div class="skill-group">
-            <h3>Backend &amp; dữ liệu</h3>
-            <ul class="chips">
-              <li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>SQL</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h3>Cloud</h3>
-            <ul class="chips">
-              <li>AWS</li><li>EC2</li><li>AWS Skill Builder</li>
-            </ul>
-          </div>
-          <div class="skill-group">
-            <h3>Công cụ</h3>
-            <ul class="chips">
-              <li>Git</li><li>GitHub</li><li>VS Code</li><li>Android Studio</li>
-            </ul>
-          </div>
-        </section>
+        </div>
 
-        <section aria-labelledby="certs">
-          <h2 id="certs">Học tập &amp; chứng chỉ</h2>
-          <div class="item">
-            <h3>AWS Academy Cloud Foundations</h3>
-            <p>Hoàn thành khóa học với kết quả 92.63%.</p>
+        <div class="static-hero-ballet">
+          <div class="static-ballet-inner">
+            <p class="eyebrow">02 / VŨ ĐIỆU NGUYÊN LIỆU</p>
+            <h2 class="section-heading">Một chút từ mỗi tầng vị.</h2>
+            <div class="static-plate-showcase">
+              <div class="static-plate-stack">
+                <img
+                  src="assets/pizza-plate-missing-slice.webp"
+                  alt="Chiếc Pizza Napoli nướng củi trên đĩa gốm thủ công được ghép trọn vẹn từ miếng bánh tam giác"
+                  width="1280"
+                  height="714"
+                  class="static-plate-base"
+                />
+                <img
+                  src="assets/pizza-slice-locked.webp"
+                  alt=""
+                  width="1280"
+                  height="714"
+                  class="static-plate-locked-slice"
+                />
+              </div>
+            </div>
+            <ul class="static-ingredient-grid">
+              <li><strong>Húng quế tươi</strong><span>Hái sớm mỗi ngày, thơm dịu</span></li>
+              <li><strong>Dầu ô-liu nguyên chất</strong><span>Ép lạnh từ vùng Puglia</span></li>
+              <li><strong>Pepperoni nướng cạnh</strong><span>Cong viền giòn, đậm vị cay nhẹ</span></li>
+              <li><strong>Fior di Latte</strong><span>Phô mai tươi mềm béo kéo sợi</span></li>
+              <li><strong>Sốt San Marzano</strong><span>Cà chua nghiền tay giữ vị ngọt</span></li>
+              <li><strong>Đế bột ủ 72 giờ</strong><span>Viền phồng cháy báo, ruột nhẹ bụng</span></li>
+            </ul>
           </div>
-          <div class="item">
-            <h3>AWS Certified Cloud Practitioner (CLF-C02)</h3>
-            <p>Đang ôn luyện.</p>
-          </div>
-          <div class="item">
-            <h3>Scrimba — Frontend Developer Path</h3>
-            <p>Đang học: HTML/CSS, JavaScript, APIs và React.</p>
-          </div>
-        </section>
+        </div>
+      </div>
+    </section>
 
-        <section aria-labelledby="info">
-          <h2 id="info">Thông tin nhanh</h2>
-          <dl>
-            <div class="fact"><dt>Định hướng</dt><dd>Cloud Engineer</dd></div>
-            <div class="fact"><dt>Trường</dt><dd>HUTECH</dd></div>
-            <div class="fact"><dt>GPA</dt><dd>3.3 / 4.0</dd></div>
-            <div class="fact"><dt>Nơi ở</dt><dd>TP. Hồ Chí Minh</dd></div>
-          </dl>
-        </section>
-      </aside>
-    </div>
+    <!-- =========================================================================
+         SECTION 04: THỰC ĐƠN LÒ CỦI (Asymmetric Editorial Menu Showcase)
+         ========================================================================= -->
+    <section class="section-menu" id="thuc-don" aria-labelledby="menu-heading">
+      <div class="container">
+        <div class="menu-header reveal-group">
+          <div class="menu-header-left">
+            <p class="eyebrow">04 / THỰC ĐƠN LÒ CỦI</p>
+            <h2 class="section-heading" id="menu-heading">Ba công thức giữ lửa Napoli.</h2>
+          </div>
+          <div class="menu-header-right">
+            <p class="section-lede">Mỗi chiếc bánh được kéo tay ngay khi bạn gọi món, không dùng cán bột, ra lò đúng 90 giây để viền bánh giòn ngoài và mềm ẩm bên trong.</p>
+            <div class="filter-bar" role="tablist" aria-label="Lọc theo phong vị pizza">
+              <button type="button" class="filter-chip is-active" data-filter="all" role="tab" aria-selected="true">Tất cả (03)</button>
+              <button type="button" class="filter-chip" data-filter="classic" role="tab" aria-selected="false">Cổ điển</button>
+              <button type="button" class="filter-chip" data-filter="spicy" role="tab" aria-selected="false">Cay nồng</button>
+              <button type="button" class="filter-chip" data-filter="white" role="tab" aria-selected="false">Phô mai &amp; Nấm</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-grid reveal-group" id="menu-grid">
+          <article class="pizza-card" data-category="classic">
+            <div class="card-media">
+              <img src="assets/menu-margherita.webp" alt="Pizza Margherita DOP nướng củi với sốt cà chua đỏ, phô mai trắng và lá húng quế tươi" width="1080" height="810" loading="lazy" decoding="async" />
+              <span class="card-tag">72H SOURDOUGH</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>Margherita DOP</h3>
+                <span class="card-price">245.000đ</span>
+              </div>
+              <p class="card-desc">Cà chua San Marzano nghiền tay, phô mai Fior di Latte tan chảy, húng quế tươi và dầu ô-liu ép lạnh.</p>
+              <div class="card-footer">
+                <span class="card-meta">Cỡ 30cm · Chay lacto</span>
+                <button type="button" class="card-pick-btn" data-pick-pizza="Margherita DOP">Chọn đặt bàn</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="pizza-card" data-category="spicy">
+            <div class="card-media">
+              <img src="assets/menu-diavola.webp" alt="Pizza Diavola Mật Ong Cay với lát pepperoni cong viền, ớt tươi và mật ong rưới vàng" width="1080" height="810" loading="lazy" decoding="async" />
+              <span class="card-tag is-signature">BÁN CHẠY NHẤT</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>Diavola Mật Ong Cay</h3>
+                <span class="card-price">285.000đ</span>
+              </div>
+              <p class="card-desc">Pepperoni kiểu Calabria nướng cong giòn cạnh, ớt lát tươi, mozzarella kéo sợi và mật ong hoa rừng rưới nóng.</p>
+              <div class="card-footer">
+                <span class="card-meta">Cỡ 30cm · Cay vừa</span>
+                <button type="button" class="card-pick-btn" data-pick-pizza="Diavola Mật Ong Cay">Chọn đặt bàn</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="pizza-card" data-category="white">
+            <div class="card-media">
+              <img src="assets/menu-truffle.webp" alt="Pizza Tartufo Nấm Rừng nền trắng với nấm porcini nướng, phô mai mozzarella và lát nấm truffle đen" width="1080" height="810" loading="lazy" decoding="async" />
+              <span class="card-tag">ĐẾ TRẮNG BIANCA</span>
+            </div>
+            <div class="card-body">
+              <div class="card-title-row">
+                <h3>Tartufo &amp; Nấm Rừng</h3>
+                <span class="card-price">320.000đ</span>
+              </div>
+              <p class="card-desc">Nền kem phô mai Fior di Latte, nấm porcini áp chảo bơ tỏi, nấm truffle đen bào mỏng và cỏ xạ hương.</p>
+              <div class="card-footer">
+                <span class="card-meta">Cỡ 30cm · Hương thơm đậm</span>
+                <button type="button" class="card-pick-btn" data-pick-pizza="Tartufo & Nấm Rừng">Chọn đặt bàn</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 05: NGHI THỨC 485°C (The One Designed Interactive Moment)
+         Dark charred-oak section breaking visual rhythm from cream menu
+         ========================================================================= -->
+    <section class="section-ritual" id="nghi-thuc" aria-labelledby="ritual-heading">
+      <div class="ritual-ember-glow" aria-hidden="true"></div>
+      <div class="container">
+        <div class="ritual-layout">
+          <div class="ritual-interactive reveal-group">
+            <p class="eyebrow eyebrow-cream">05 / NGHI THỨC LÒ CỦI</p>
+            <h2 class="section-heading heading-cream" id="ritual-heading">Giữ lửa đủ 485°C trong 90 giây.</h2>
+            <p class="ritual-lede">Lò nướng điện thông thường dừng ở 250°C và làm khô đế bánh sau 12 phút. Nhấn giữ vòng lửa bên dưới để cảm nhận ngưỡng nhiệt làm nên lớp viền cháy báo giòn rụm.</p>
+
+            <div class="oven-dial-wrap">
+              <button
+                type="button"
+                class="oven-hold-btn"
+                id="oven-hold-btn"
+                aria-label="Nhấn giữ hoặc giữ phím Space để đốt lò lên 485 độ C"
+                aria-pressed="false"
+              >
+                <svg class="oven-ring-svg" viewBox="0 0 180 180" aria-hidden="true">
+                  <circle class="oven-ring-track" cx="90" cy="90" r="78" />
+                  <circle class="oven-ring-fill" id="oven-ring-fill" cx="90" cy="90" r="78" stroke-dasharray="490" stroke-dashoffset="490" />
+                </svg>
+                <span class="oven-dial-center">
+                  <span class="oven-temp-readout" id="oven-temp-readout">24°C</span>
+                  <span class="oven-dial-prompt" id="oven-dial-prompt">GIỮ ĐỂ ĐỐT LÒ</span>
+                </span>
+              </button>
+              <p class="oven-status-note" id="oven-status-note" aria-live="polite">Giữ chuột, chạm tay hoặc giữ phím Space trong 1.4 giây.</p>
+            </div>
+          </div>
+
+          <ol class="craft-pillars" id="craft-pillars">
+            <li class="pillar-item" data-pillar="0">
+              <span class="pillar-index">01 · 72 GIỜ</span>
+              <h3>Ủ bột lạnh bằng men tự nhiên</h3>
+              <p>Bột mì Ý số 00 kết hợp nước lọc lạnh và men chua tự nuôi, ủ chậm ba ngày để phá vỡ gluten nặng, giúp đế bánh nhẹ bụng và có bọt khí tổ ong tự nhiên.</p>
+            </li>
+            <li class="pillar-item" data-pillar="1">
+              <span class="pillar-index">02 · SAN MARZANO</span>
+              <h3>Sốt cà chua sống nghiền tay</h3>
+              <p>Không xào nấu sẵn. Cà chua San Marzano chín cây chỉ nghiền nhẹ cùng muối biển và húng quế, giữ nguyên vị ngọt thanh bùng lên trong lò củi.</p>
+            </li>
+            <li class="pillar-item" data-pillar="2">
+              <span class="pillar-index">03 · 90 GIÂY</span>
+              <h3>Củi sồi già ở 485°C</h3>
+              <p>Nhiệt bức xạ từ vòm gạch chịu lửa chín đều mặt trên trong đúng 90 giây, phô mai tan mượt chưa kịp tách dầu và viền bánh phồng giòn chấm đốm báo.</p>
+            </li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 06: CẢM NHẬN THỰC KHÁCH & HỎI ĐÁP (Editorial Split)
+         ========================================================================= -->
+    <section class="section-story" id="cau-chuyen" aria-labelledby="story-heading">
+      <div class="container">
+        <div class="story-split">
+          <div class="quotes-column reveal-group">
+            <p class="eyebrow">06 / TỪ BÀN ĂN</p>
+            <h2 class="section-heading" id="story-heading">Điều thực khách nhớ sau miếng cuối cùng.</h2>
+
+            <blockquote class="editorial-quote">
+              <p>"Tôi từng sợ ăn pizza vì phần đế dày và ngấy dầu. Ở FORNO, viền bánh nở rỗng giòn nhẹ, phần giữa mềm mọng sốt cà chua, ăn hết nguyên chiếc vẫn rất dễ chịu."</p>
+              <footer>
+                <strong>Minh Khang</strong>
+                <span>Thực khách cuối tuần · Quận 1</span>
+              </footer>
+            </blockquote>
+
+            <blockquote class="editorial-quote">
+              <p>"Ngồi ngay quầy bar xem bếp kéo bột rồi đưa bánh vào lò củi chưa đầy hai phút đã thơm lừng cả góc bàn. Món Diavola mật ong cay cân vị xuất sắc."</p>
+              <footer>
+                <strong>Thảo Nguyên</strong>
+                <span>Đặt bàn nhóm 6 người · Thảo Điền</span>
+              </footer>
+            </blockquote>
+          </div>
+
+          <div class="faq-column reveal-group">
+            <p class="eyebrow">HỎI ĐÁP NHANH</p>
+            <div class="faq-list">
+              <details class="faq-item" open>
+                <summary>Những chấm đen trên viền bánh có phải bị cháy đắng không?</summary>
+                <p>Không. Đó là hiện tượng "leoparding" đặc trưng của pizza Napoli nướng ở 485°C. Bọt khí từ bột ủ 72 giờ phồng nhanh gặp nhiệt cao tạo lớp vỏ mỏng thơm mùi khói gỗ sồi, vị ngọt hậu chứ không đắng khét.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Quán có phục vụ lựa chọn cho người ăn chay không?</summary>
+                <p>Có. Margherita DOP và Tartufo &amp; Nấm Rừng đều dùng nguyên liệu thuần rau củ và phô mai tươi. Bạn có thể ghi chú không hành tỏi hoặc thêm rau rocket khi đặt bàn.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Nhóm đông từ 8 người có cần đặt trước không?</summary>
+                <p>Nên đặt trước ít nhất 3 tiếng để bếp giữ bàn dài gần quầy lò củi và chuẩn bị đủ mẻ bột ủ 72 giờ cho nhóm của bạn.</p>
+              </details>
+              <details class="faq-item">
+                <summary>Pizza mang về có giữ được độ giòn như ăn tại chỗ không?</summary>
+                <p>Bánh ngon nhất trong 5 phút đầu rời lò. Nếu mang về, chúng tôi dùng hộp giấy thoáng hơi chuyên dụng và kèm hướng dẫn áp chảo 90 giây để viền bánh giòn lại như mới nướng.</p>
+              </details>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================================
+         SECTION 07: ĐẶT BÀN (Single Clear Conversion Funnel)
+         ========================================================================= -->
+    <section class="section-reserve" id="dat-ban" aria-labelledby="reserve-heading">
+      <div class="container">
+        <div class="reserve-card reveal-group">
+          <div class="reserve-info">
+            <p class="eyebrow">07 / ĐẶT BÀN</p>
+            <h2 class="section-heading" id="reserve-heading">Giữ chỗ gần lò củi tối nay.</h2>
+            <p class="reserve-copy">Bột chua ủ lạnh mỗi ngày chỉ có số lượng giới hạn 140 phần. Đặt trước giúp bếp giữ đúng mẻ bột tươi nhất cho bàn của bạn.</p>
+            <dl class="reserve-facts">
+              <div>
+                <dt>Giờ mở cửa</dt>
+                <dd>11:00 - 22:30 (Thứ 2 đến Chủ Nhật)</dd>
+              </div>
+              <div>
+                <dt>Địa chỉ</dt>
+                <dd>42 Đồng Khởi, Quận 1, TP. Hồ Chí Minh</dd>
+              </div>
+              <div>
+                <dt>Hotline đặt bàn</dt>
+                <dd>028 3824 0485</dd>
+              </div>
+            </dl>
+          </div>
+
+          <div class="reserve-form-wrap">
+            <div class="form-error-summary" id="form-error-summary" role="alert" tabindex="-1" hidden></div>
+
+            <form class="reserve-form" id="reserve-form" novalidate>
+              <div class="form-row-2">
+                <div class="field">
+                  <label for="guest-name">Họ và tên <span aria-hidden="true">*</span></label>
+                  <input id="guest-name" name="name" type="text" autocomplete="name" required placeholder="Nguyễn Minh Anh" aria-describedby="err-name" />
+                  <span class="field-error" id="err-name" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="guest-phone">Số điện thoại <span aria-hidden="true">*</span></label>
+                  <input id="guest-phone" name="phone" type="tel" autocomplete="tel" required placeholder="0912 345 678" aria-describedby="err-phone" />
+                  <span class="field-error" id="err-phone" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="form-row-3">
+                <div class="field">
+                  <label for="guest-date">Ngày đến <span aria-hidden="true">*</span></label>
+                  <input id="guest-date" name="date" type="date" required aria-describedby="err-date" />
+                  <span class="field-error" id="err-date" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="guest-time">Khung giờ <span aria-hidden="true">*</span></label>
+                  <select id="guest-time" name="time" required aria-describedby="err-time">
+                    <option value="">Chọn giờ</option>
+                    <option value="11:30">11:30 · Trưa</option>
+                    <option value="12:30">12:30 · Trưa</option>
+                    <option value="18:00">18:00 · Tối sớm</option>
+                    <option value="19:15">19:15 · Giờ cao điểm</option>
+                    <option value="20:30">20:30 · Tối muộn</option>
+                  </select>
+                  <span class="field-error" id="err-time" aria-live="polite"></span>
+                </div>
+                <div class="field">
+                  <label for="guest-size">Số khách <span aria-hidden="true">*</span></label>
+                  <select id="guest-size" name="guests" required aria-describedby="err-size">
+                    <option value="2">2 khách</option>
+                    <option value="4" selected>4 khách</option>
+                    <option value="6">6 khách</option>
+                    <option value="8">8+ khách</option>
+                  </select>
+                  <span class="field-error" id="err-size" aria-live="polite"></span>
+                </div>
+              </div>
+
+              <div class="field">
+                <label for="guest-note">Món yêu thích hoặc ghi chú bàn</label>
+                <textarea id="guest-note" name="note" rows="3" placeholder="Ví dụ: Giữ bàn gần quầy lò củi, đặt trước 1 Diavola Mật Ong Cay..."></textarea>
+              </div>
+
+              <div class="form-submit-row">
+                <button type="submit" class="btn-terracotta-solid" id="reserve-submit">XÁC NHẬN ĐẶT BÀN</button>
+                <p class="form-honest-note">Biểu mẫu trình diễn tĩnh: xác nhận hiển thị ngay tại trình duyệt và không gửi dữ liệu ra máy chủ ngoài.</p>
+              </div>
+            </form>
+
+            <div class="reserve-success" id="reserve-success" role="status" aria-live="polite" hidden>
+              <span class="success-badge">ĐÃ GHI NHẬN BẢN XEM TRƯỚC</span>
+              <h3>Hẹn gặp bạn tại bàn FORNO.</h3>
+              <p id="success-summary-text"></p>
+              <p class="success-meta" id="success-code"></p>
+              <button type="button" class="btn-ink-outline" id="reserve-reset">Đặt thêm bàn khác</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
   </main>
-</div>
-<footer>Huỳnh Nhật Huy · nhathuy.cv</footer>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#top" class="brand-lockup" aria-label="Quay lại đầu trang FORNO Artisan Pizzeria">
+          <span class="brand-wordmark">FORNO</span>
+          <span class="brand-sub">artisan pizzeria</span>
+        </a>
+        <p class="footer-disclosure">FORNO Artisan Pizzeria là thương hiệu giả định được tạo cho bản trình diễn trải nghiệm cuộn trang Pizza Twirl.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#top">Trang chủ</a>
+        <a href="#thuc-don">Thực đơn</a>
+        <a href="#nghi-thuc">Nghi thức 485°C</a>
+        <a href="#dat-ban">Đặt bàn</a>
+      </div>
+      <div class="footer-meta">
+        <span>42 Đồng Khởi, Quận 1, TP. HCM</span>
+        <span>11:00 - 22:30 hằng ngày</span>
+      </div>
+    </div>
+  </footer>
 </body>
 </html>
